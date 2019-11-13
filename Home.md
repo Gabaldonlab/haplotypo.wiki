@@ -1,4 +1,4 @@
-### ## Description
+### Description
 HaploTypo is a pipeline designed to perform variant calling and to assign alleles to a given haplotype in the presence of a phased reference genome of a closely-related organism. With HaploTypo you can obtain genome heterozygosity and variant phasing information, with no need to pass through the demanding traditional de novo genome phasing process.
 
 The pipeline is divided into four independent modules, each of them consisting of a separate python script. The modules perform the following steps:
