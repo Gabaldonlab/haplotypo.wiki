@@ -14,7 +14,6 @@ First, HaploTypo performs read mapping and variant calling of a given sample ind
 Table 1. White and grey background colors in the table represent the two haplotypes in each case scenario. Ref: reference allele provided by ‘sample.pass.snp.vcf’ files, or by ‘haplotype.fasta’ file in the absence of called SNP in one of the haplotypes; Alt: alternative allele provided by ’sample.pass.snp.vcf’ files; GT: genotype provided by ’sample.pass.snp.vcf’ files; iAlt: alternative allele inferred by HaploTypo module 3 for each haplotype of an individual different from the reference; Category: ”phased” - HaploTypo can assign an allele to each haplotype, “unphased” - HaploTypo cannot assign an allele to each haplotype, or “unsolved” - HaploTypo found an incompatibility in the alleles or genotypes reported for each haplotype; Reported: “no” - position and alternative allele for this haplotype are not reported, ‘sample.corrected_amb1/2.vcf’ - file where alternative alleles are reported using an ambiguity code or random assignation (-amb 1 and -amb 2 options respectively, depending on the user’s choice), ‘sample.unphasedVariants_amb0/1/2.bed’ - file where unphased positions are reported, ‘sample.unsolved_amb0/1/2.bed’ - file where unsolved positions are reported.
 
 ![](https://github.com/Gabaldonlab/haplotypo/blob/master/wiki/images/haplotypo.tbl1.png)
-![](https://github.com/Gabaldonlab/haplotypo/blob/master/wiki/images/haplotypo.tbl2.png)
 
 ### FAQS
 **Why should I use HaploTypo?**
