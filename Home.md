@@ -52,6 +52,10 @@ By default the variant filtration process uses the best practices described by t
 
 The coordinates table is a tab separated file indicating the position correspondence of the two haplotypes. It is required as an input when the two haplotypes do not have a one-to-one correspondence due to the presence of INDELs.
 
+**Does HaploTypo deal with inversions and translocations?**
+
+Yes, just make sure that the position correspondence between chromosomes for complex variants are included in the coordinates table.
+
 **Why does not HaploTypo generate the coordinates table for me?**
 
 To obtain the coordinates correspondence between two haplotypes a genome alignment step would be necessary. This alignment is highly dependent on genomic features such as haplotype divergence, and genomic rearrangements. Because of that we believe that an automated script would be risky. Therefore, we strongly suggest that you carefully adapt your method to obtain such table according to the features of your phased genome.
